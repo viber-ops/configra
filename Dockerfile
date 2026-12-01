@@ -12,7 +12,7 @@ COPY web/src ./src
 RUN npm run build
 RUN node scripts/export-licenses.mjs /src/web/dist /out/ui-licenses
 
-FROM --platform=$BUILDPLATFORM golang:1.26.11-bookworm@sha256:dc40a13b61304647ed7e5d581d246b86413dfc29d63c6d018310feb93cd98fc0 AS build
+FROM --platform=$BUILDPLATFORM golang:1.26.11-bookworm@sha256:ea47ee45f1284d60f9cc09cb2c3bb4f508c256b640bd8bb30342ff13d1adcb52 AS build
 
 ARG TARGETOS
 ARG TARGETARCH
